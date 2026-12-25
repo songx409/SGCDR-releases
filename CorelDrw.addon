@@ -1,7 +1,7 @@
 <Addon>
   <Name>SGCDR</Name>
   <Guid>9b6c33eb-3a87-5c7b-b4c0-52dcb8449744</Guid>
-  <Version>0.2.20.0</Version>
+  <Version>0.2.37.0</Version>
   <Description>SGCDR CorelDRAW productivity tools (2026/X8)</Description>
   <UI>
     <AppUI>AppUI.xslt</AppUI>
